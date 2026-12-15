@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Favorite Place</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+        }
+
+        header {
+            background-color: teal;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: darkslategray;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        img {
+            width: 250px;
+            height: 150px;
+            object-fit: cover;
+            display: block;
+            margin: 10px auto;
+            border-radius: 8px;
+        }
+
+        img:hover {
+            opacity: 0.7;
+        }
+
+        figure {
+            margin: 15px;
+        }
+
+        figcaption {
+            font-weight: bold;
+        }
+
+        input, textarea {
+            display: block;
+            margin: 10px auto;
+            padding: 10px;
+            width: 80%;
+        }
+
+        footer {
+            background-color: teal;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="home">
+        <h1>My Favorite Place</h1>
+        <p>Boracay Beach</p>
+        <p>A Beautiful Place in the Philippines</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- HOME -->
+        <section>
+            <h2>Welcome to Boracay!</h2>
+
+            <p>
+                Welcome to my website!
+                Boracay is a beautiful place in the Philippines.
+                It is famous for its white sand and clear water.
+                Hinding Hindi kayo mag sisisi sa pag bisista dito!
+                Super Nakaka relax!
+            </p>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about">
+            <h2>About Boracay</h2>
+
+            <p>
+                Boracay is located in Aklan, Philippines.
+            </p>
+
+            <p>
+                It became famous because of its beautiful
+                beaches and tourist attractions.
+            </p>
+
+            <p>
+                I like Boracay because it is peaceful,
+                relaxing, and beautiful.
+            </p>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery">
+            <h2>My Gallery</h2>
+
+            <figure>
+                <img src="sunsetboracay.webp" alt="Picture 1">
+                <figcaption>Beautiful Beach</figcaption>
+            </figure>
+
+            <figure>
+                <img src="Beach.webp" alt="Picture 2">
+                <figcaption>White Sand</figcaption>
+            </figure>
+
+            <figure>
+                <img src="sand.webp" alt="Picture 3">
+                <figcaption>Beautiful Scenery</figcaption>
+            </figure>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form>
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Message:</label>
+                <textarea placeholder="Write your message" required></textarea>
+
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Creator of this website: Carl Rainier M. Alpa</p>
+        <p>Course: BSCS</p>
+        <p>thank you for Visiting my website!</p>
+        <p>Advance Merry Christmas to you!</p>
+    </footer>
+
+</body>
+</html>
